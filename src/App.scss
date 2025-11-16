@@ -1,0 +1,170 @@
+$primary-color: #87cefa;
+$text-color: #333;
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.view-container {
+  width: 992px;
+}
+
+.view-buttons {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+
+  a {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: $primary-color;
+      transform: translateY(-1px);
+    }
+
+    &.active {
+      color: #333;
+      background-color: $primary-color;
+      box-shadow: 0 0 6px rgba($primary-color, 0.6);
+    }
+  }
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.page404-holder {
+  border-radius: 6px;
+  background: tomato;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.header-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  button {
+    box-sizing: border-box;
+    color: $text-color;
+    background-color: white;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    padding: 8px;
+  }
+}
+
+.is-light-theme {
+  background: white;
+
+  h1 {
+    color: $text-color;
+  }
+
+  .header-buttons button {
+    color: white;
+    background-color: $text-color;
+  }
+
+  .add-contact-form {
+    background: transparent;
+
+    .form-group {
+      label {
+        color: $text-color;
+      }
+
+      input {
+        color: $text-color;
+        background-color: transparent !important;
+      }
+    }
+  }
+
+  .contacts-list {
+    background: transparent;
+
+    h2 {
+      color: $text-color;
+    }
+
+    table {
+      tr:nth-child(even) {
+        background: rgba(0, 0, 0, 0.07);
+      }
+
+      th {
+        background-color: transparent;
+        border: 2px solid $text-color;
+        color: $text-color;
+      }
+
+      td {
+        color: $text-color;
+      }
+    }
+  }
+
+  .auth-holder h2 {
+    color: $text-color;
+  }
+}
